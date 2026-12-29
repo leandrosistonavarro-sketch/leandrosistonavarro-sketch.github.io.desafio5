@@ -16,7 +16,7 @@
   <header>
     <div class="rnk-container-header">
       <div class="row">
-        <nav class="navbar navbar-expand rnk-header">
+        <nav class="navbar navbar-expand-lg rnk-header">
           <div class="container-fluid">
             <h1 class="visually-hidden">We are creatives</h1>
             <img class="img-header" src="images/logo.svg" alt="logo">
@@ -24,11 +24,11 @@
               tabindex="-1">
               <div class="modal-dialog modal-95">
                 <div class="modal-content">
-                  <ul class="modal-body rnk-header-nav">
-                    <li class="rnk-header2-links"><a href="#" class="rnk-header-links">About</a></li>
-                    <li class="rnk-header2-links"><a href="#" class="rnk-header-links">Services</a></li>
-                    <li class="rnk-header2-links"><a href="#" class="rnk-header-links">Projects</a></li>
-                    <li class="rnk-header2-links"><a href="#" class="rnk-header-links">Contact</a></li>
+                  <ul class=" rnk-header-nav">
+                    <li class="rnk-header-links"><a href="#" class="rnk-header2-links">About</a></li>
+                    <li class="rnk-header-links"><a href="#" class="rnk-header2-links">Services</a></li>
+                    <li class="rnk-header-links"><a href="#" class="rnk-header2-links">Projects</a></li>
+                    <li class="rnk-header-links"><a href="#" class="rnk-header2-links">Contact</a></li>
                   </ul>
                 </div>
               </div>
@@ -53,16 +53,9 @@
     </div>
   </header>
   <main>
-    <div class="container-hero">
-      
-    </div>
     <div class="container-dobra1">
-      <div class="cont-1">
-        <picture>
-          <source media="(max-width: 62rem)" srcset="images/mobile/image-transform.jpg">
-          <img class="col-6-lg" src="images/desktop/image-transform.jpg" alt="">
-        </picture>
-        <div class="text-a">
+      <div class="row row-cols-1 row-cols-lg-2">
+        <div class="col text-a order-lg-1 order-2">
           <div class="text-1">
             <h2>Transform your brand</h2>
             <p>We are a full-service creative agency specializing in helping brands grow fast. Engage your clients through
@@ -70,13 +63,19 @@
             <a href="">Learn more</a>
           </div>
         </div>
-      </div>
-      <div class="cont-2">
-        <picture>
-          <source media="(max-width: 62rem)" srcset="images/mobile/image-stand-out.jpg">
-          <img class="col-6-lg" src="images/desktop/image-stand-out.jpg" alt="">
-        </picture>
-        <div class="text-a">
+        <div class="col order-lg-2 order-1">
+          <picture class="img-1-2">
+            <source media="(max-width: 62rem)" srcset="images/mobile/image-transform.jpg">
+            <img src="images/desktop/image-transform.jpg" alt="">
+          </picture>
+        </div>
+        <div class="col order-3">
+          <picture class="img-1-2">
+            <source media="(max-width: 62rem)" srcset="images/mobile/image-stand-out.jpg">
+            <img src="images/desktop/image-stand-out.jpg" alt="">
+          </picture>
+        </div>
+        <div class="col text-a order-4">
           <div class="text-1">
             <h2>Stand out to the right audience</h2>
             <p>Using a collaborative formula of designers, researchers, photographers, videographers, and copywriters, we’ll
@@ -84,52 +83,108 @@
             <a href="">Learn more</a>
           </div>
         </div>
-      </div>
-      <div class="cont-3">
-        <div class="img3 text-b col-6-lg">
-          <div class="text-2">
-            <h2>Graphic design</h2>
-            <p>Great design makes you memorable. We deliver artwork that underscores your brand message and captures potential clients’ attention.</p>
-          </div>
+        <div class="col order-5">
+            <figure class="img3 text-b">
+              <img src="images/desktop/image-graphic-design.jpg" alt="">
+              <div class="text-2">
+                <h2>Graphic design</h2>
+                <p>Great design makes you memorable. We deliver artwork that underscores your brand message and captures potential clients’ attention.</p>
+              </div>
+            </figure>
+            
+          
         </div>
-        <div class="img4 text-b col-6-lg">
-          <div class="text-2">
-            <h2>Photography</h2>
-            <p>Increase your credibility by getting the most stunning, high-quality photos that improve your business image.</p>
-          </div>
+        <div class="col order-last">
+            
+            <div class="text-2">
+              <h2>Photography</h2>
+              <p>Increase your credibility by getting the most stunning, high-quality photos that improve your business image.</p>
+            </div>
+          
         </div>
       </div>
     </div>
-    <div class="dobra2">
-      <h2>Client testimonials</h2>
+
+
+
+
+    <div class="container-lg">
+      <h2 class="h-testi">Client testimonials</h2>
       <div class="testimonials">
         <div class="testi-1">
+          <img class="rostos" src="images/image-emily.jpg" alt="">
           <p>We put our trust in Sunnyside and they delivered, making sure our needs were met and deadlines were always hit.</p>
-          <p>Emily R.</p>
+          <p class="nomes">Emily R.</p>
           <p>Marketing Director</p>
         </div>
-        <div class="testi-2">
+        <div class="testi-1">
+          <img class="rostos" src="images/image-thomas.jpg" alt="">
           <p>Sunnyside’s enthusiasm coupled with their keen interest in our brand’s success made it a satisfying and enjoyable experience.</p>
-          <p>Thomas S.</p>
+          <p class="nomes">Thomas S.</p>
           <p>Chief Operating Officer</p>
         </div>
-        <div class="testi-3">
+        <div class="testi-1">
+          <img class="rostos" src="images/image-jennie.jpg" alt="">
           <p>Incredible end result! Our sales increased over 400% when we worked with Sunnyside. Highly recommended!</p>
-          <p>Jennie F.</p>
+          <p class="nomes">Jennie F.</p>
           <p>Business Owner</p>
         </div>
       </div>
     </div>
+
+
+    <div class="row row-cols-2 row-cols-lg-4">
+      <div class="col">
+        <picture class="img-1-2">
+          <source media="(max-width: 62rem)" srcset="images/mobile/image-gallery-milkbottles.jpg">
+          <img src="images/desktop/image-gallery-milkbottles.jpg" alt="">
+        </picture>
+      </div>
+      <div class="col">
+        <picture class="img-1-2">
+          <source media="(max-width: 62rem)" srcset="images/mobile/image-gallery-orange.jpg">
+          <img src="images/desktop/image-gallery-orange.jpg" alt="">
+        </picture>
+      </div>
+      <div class="col">
+        <picture class="img-1-2">
+          <source media="(max-width: 62rem)" srcset="images/mobile/image-gallery-cone.jpg">
+          <img src="images/desktop/image-gallery-cone.jpg" alt="">
+        </picture class="img-1-2">
+      </div>
+      <div class="col">
+        <picture class="img-1-2">
+          <source media="(max-width: 62rem)" srcset="images/mobile/image-gallery-sugar-cubes.jpg">
+          <img src="images/desktop/image-gallery-sugarcubes.jpg" alt="">
+        </picture>
+      </div>
+    </div>
   </main>
 
-  About
-  Services
-  Projects
-  Contact
+  
 
-  <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
+  <footer>
+    <div class="container-lg">
+      <div class="container-footer">
+        <img class="img-footer" src="images/logo.svg" alt="">
+        <div class="links">
+          <a href="">About</a>
+          <a href="">Services</a>
+          <a href="">Projects</a>
+        </div>
+        <div class="contatos">
+          <img src="images/icon-facebook.svg" alt="">
+          <img src="images/icon-instagram.svg" alt="">
+          <img src="images/icon-twitter.svg" alt="">
+          <img src="images/icon-pinterest.svg" alt="">
+        </div>
+      </div>
+      <div>
+        Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+        Coded by <a href="https://github.com/leandrosistonavarro-sketch/leandrosistonavarro-sketch.github.io.desafio3.git">@leandrosistonavarro-sketch</a>.
+      </div>
+    </div>
+    
   </footer>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
   <script src="/bootstrap.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>

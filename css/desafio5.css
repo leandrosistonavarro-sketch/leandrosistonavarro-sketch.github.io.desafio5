@@ -4,6 +4,19 @@
     
 .attribution a { color: hsl(228, 45%, 44%); }
 
+.row {
+    margin-inline: 0rem;
+}
+
+.row>* {
+    padding-right: 0rem;
+    padding-left: 0rem;
+}
+
+.navbar-toggler {
+    border: solid 2px white;
+}
+
 h1 {
     font-size: 5rem;
     text-align: center;
@@ -13,10 +26,14 @@ h1 {
 
 h2 {
     font-size: 3rem;
+    font-family: "Fraunces", serif;
 }
 
 p {
     font-size: 1.5rem;
+    font-family: "barlow", serif;
+    color: hsl(213, 9%, 39%);
+    font-weight: 600;
 }
 
 a {
@@ -32,7 +49,9 @@ header {
     background: url(../images/desktop/image-header.jpg);
     width: 100%;
     min-height: 100vh;
+    background-position: center;
     background-size: cover;
+    background-repeat: no-repeat;
 }
 
 .rnk-container-header {
@@ -75,6 +94,12 @@ header {
     margin-block: 6rem;
 }
 
+.img-1-2 img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 .cont-1 {
     display: flex;
     flex-direction: row-reverse;
@@ -88,54 +113,107 @@ header {
 }
 
 .text-b {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
     justify-content: end;
-    padding-block-end: 4rem;
 }
 
 .text-1 {
-    max-width: 80%;
+    width: 80%;
+    height: max(24rem, 14rem);
 }
 
 .text-2 {
-    max-width: 80%;
+    max-width: 75%;
     text-align: center;
-}
-
-.cont-2 {
-    display: flex;
-}
-
-.cont-3 {
-    display: flex;
+    display: block;
+    position: absolute;
+    bottom: 3rem;
+    margin-inline-start: 7rem;
 }
 
 .img3 {
-    background: url(../images/desktop/image-graphic-design.jpg);
-    background-size: contain;
-    min-height: 62vh;
+    background-size: cover;
     background-repeat: no-repeat;
-    height: 8rem;
+    min-height: 100vh;
+    position: relative;
 }
 
 .img4 {
     background: url(../images/desktop/image-photography.jpg);
-    background-size: contain;
-    min-height: 62vh;
+    background-size: cover;
     background-repeat: no-repeat;
+    min-height: 100vh;
+    position: relative;
 }
 
-.dobra2 {
+.h-testi {
     text-align: center;
+    color: hsl(210, 4%, 67%);
+    margin-block: 9rem;
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: 0.6rem;
+    text-transform: uppercase;
 }
 
 .testimonials {
     display: flex;
+    gap: 4rem;
+    margin-block-end: 9rem;
+}
+
+.testi-1 {
+    text-align: center;
+}
+
+.nomes {
+    font-weight: 800;
+    font-family: "Fraunces", serif;
+    color: hsl(212, 27%, 19%);
+}
+
+.rostos {
+    border-radius: 50%;
+}
+
+footer {
+    background-color: hsl(167, 39%, 59%);
+}
+
+.container-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+    padding-block: 8rem;
+}
+
+.img-footer {
+    width: 16rem;
+}
+
+.links {
+    display: flex;
+    gap: 3.5rem;
+}
+
+.links a {
+    text-decoration: none;
+    color: hsl(167, 34%, 41%);
+    font-weight: 500;
+}
+
+.contatos {
+    display: flex;
+    gap: 1rem;
 }
 
 @media screen and (width <=62rem) {
+    header {
+        background: url(../images/mobile/image-header.jpg);
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
 
     .modal-dialog {
         z-index: 1000;
@@ -168,22 +246,15 @@ header {
         padding-block-end: 1.5rem;
         padding-block-start: 1.5rem;
         padding-inline-start: 1.5rem;
+        color: hsl(232, 10%, 55%);
     }
 
     .modal-body {
         padding: 0rem;
     }
 
-    .cont-1 {
-        flex-direction: column;
-    }
-
-    .cont-2 {
-        flex-direction: column;
-    }
-
-    .cont-3 {
-        flex-direction: column;
+    .text-a {
+        margin-block: 8rem;
     }
 
     .img3 {
@@ -198,5 +269,9 @@ header {
         background-size: contain;
         background-repeat: no-repeat;
         min-height: 100vh;
+    }
+
+    .testimonials {
+        flex-direction: column;
     }
 }
